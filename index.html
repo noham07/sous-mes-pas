@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sous mes pas — remonter le temps le long de sa trace</title>
+  </head>
+  <body>
+    <div id="map"></div>
+
+    <aside class="panel">
+      <h1>Sous mes pas <small id="version"></small></h1>
+      <p class="tagline">Remonte le temps le long de ta trace.</p>
+      <label class="button">
+        Importer un GPX
+        <input id="file" class="visually-hidden" type="file" accept=".gpx,application/gpx+xml" />
+      </label>
+      <button id="demo" class="button secondary" type="button" hidden>Ma sortie de démo</button>
+      <p class="hint">Ou dépose le fichier sur la carte. Il est lu dans ton navigateur, sans envoi.</p>
+      <p id="message" class="message" role="status"></p>
+      <section id="activity" hidden>
+        <h2 id="name"></h2>
+        <dl>
+          <div><dt>Distance</dt><dd id="distance"></dd></div>
+          <div><dt>D+</dt><dd id="gain"></dd></div>
+          <div><dt>Durée</dt><dd id="duration"></dd></div>
+        </dl>
+      </section>
+    </aside>
+
+    <footer class="timeline">
+      <output id="era" for="slider"></output>
+      <input id="slider" type="range" min="0" step="0.01" aria-label="Époque de la carte" />
+      <ol id="stops"></ol>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

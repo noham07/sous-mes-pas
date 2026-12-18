@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+
+# Données personnelles : les traces (position, horaires, cardio) restent en local.
+private/
+*.gpx
+*.fit
+*.tcx
